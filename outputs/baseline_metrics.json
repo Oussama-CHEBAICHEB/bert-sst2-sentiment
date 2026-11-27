@@ -1,0 +1,26 @@
+{
+  "model": "TF-IDF + LogisticRegression",
+  "best_params": {
+    "clf__C": 10,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "cv_accuracy": 0.9159750550944813,
+  "heldout_accuracy": 0.9233966745843231,
+  "accuracy": 0.8188073394495413,
+  "f1_macro": 0.8180021663892632,
+  "precision_negative": 0.8497409326424871,
+  "recall_negative": 0.7663551401869159,
+  "f1_negative": 0.8058968058968059,
+  "precision_positive": 0.7942386831275721,
+  "recall_positive": 0.8693693693693694,
+  "f1_positive": 0.8301075268817204,
+  "n_params": 73185,
+  "vocab_size": 73184,
+  "grid_search_time_s": 29.280740700000024,
+  "train_time_s": 2.4554688930511475,
+  "latency_ms_batch": 0.05223646788988494,
+  "latency_ms_single": 0.5401999999889995
+}

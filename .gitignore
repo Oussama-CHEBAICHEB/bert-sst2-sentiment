@@ -1,0 +1,15 @@
+# Checkpoints et modèles BERT (plusieurs centaines de Mo)
+outputs/models/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Sauvegardes
+*.bak

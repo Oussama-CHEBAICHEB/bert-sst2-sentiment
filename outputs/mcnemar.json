@@ -1,0 +1,17 @@
+{
+  "BERT_correct_baseline_wrong": 123,
+  "BERT_wrong_baseline_correct": 27,
+  "test": "chi2 avec correction de continuité",
+  "statistic": 60.166666666666664,
+  "pvalue": 8.71557627587463e-15,
+  "table": [
+    [
+      687,
+      123
+    ],
+    [
+      27,
+      35
+    ]
+  ]
+}

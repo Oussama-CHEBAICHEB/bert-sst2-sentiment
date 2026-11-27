@@ -1,0 +1,28 @@
+# Versions alignées sur l'environnement C:\Users\oussa\Desktop\deep_learning\.venv
+# (Python 3.12.10, Windows 11, GPU NVIDIA RTX 5060 Laptop / CUDA 12.8)
+#
+# PyTorch doit être installé depuis l'index CUDA de PyTorch (build cu128,
+# requis pour les GPU Blackwell / RTX 50xx) AVANT le reste :
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# puis :
+#   pip install -r requirements.txt
+
+torch==2.11.0
+transformers==5.24.1
+datasets==5.2.0
+accelerate==1.16.0
+evaluate==0.4.6
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+statsmodels==0.15.0
+pandas==3.1.1
+numpy==2.5.5
+pyarrow==26.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.1
+ipykernel==7.4.0
+jupyterlab==4.6.6
